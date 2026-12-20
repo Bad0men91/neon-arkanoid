@@ -1,0 +1,6 @@
+{
+  "name": "Neon Arkade by SynthArk",
+  "description": "The retro cyberpunk brick breaker arcade by SynthArk with endless sectors, boss gauntlets, 2-player co-op, tactical defense bricks, and procedural FM audio synthesizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
